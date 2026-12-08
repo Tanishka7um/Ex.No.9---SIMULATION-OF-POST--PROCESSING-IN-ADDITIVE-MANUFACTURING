@@ -46,9 +46,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1056" height="493" alt="Screenshot 2026-12-08 141259" src="https://github.com/user-attachments/assets/4685390f-bd3f-484f-9043-9b851a90ccb3" />
+<img width="1052" height="486" alt="Screenshot 2026-12-08 141309" src="https://github.com/user-attachments/assets/d7444fa2-9700-4c5c-8677-6a3a459c0dc4" />
+<img width="1047" height="505" alt="Screenshot 2026-12-08 141320" src="https://github.com/user-attachments/assets/0d7e1149-445f-4b9f-a89e-01e81e41acf0" />
 
-### Name:
-### Register Number:
+### Name: TANISHKA U.M
+### Register Number:26018790
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
